@@ -8,9 +8,6 @@ Prompt textual, a otra sesión de Claude Code con acceso al repo de la Entrega 2
 
 > "necesito arreglar esto en la entrega 2. se esta ejecutando demasaidas veces el workflow o acttion y deberia ser 1 sola vez al dia, vos podes acceder a eso y ver que pasa? consume mas api? no me lelgan bien los correos ademas. no seria mas facil que solo corra cuando realmente tiene que correr? y que ahi si falla corra de nuevo?"
 
-Para armar esta entrega (documentación, comparación de corridas, y verificación de todo lo anterior), a esta sesión:
-
-> "hace todo lo que puedas de la entrega 3 para que cumpla las consigas y que quede entregado, haceme preguntas si encesitas y propone ideas si queres"
 
 ## Qué funciona
 - El contrato v3 sigue intacto — esta entrega no le tocó una línea, solo lo conectó a una herramienta real.
