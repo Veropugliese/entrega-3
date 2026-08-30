@@ -31,6 +31,6 @@ Dos cambios, exactamente los dos que se pidieron:
 - Se disparó una corrida manual de prueba después del merge: [run #103](https://github.com/Veropugliese/entrega-2/actions/runs/33281420829), 29/08 23:37 UTC, sobre el commit ya arreglado (`e130adc`) — `conclusion: success`.
 - La corrida programada de ese mismo día ([run #89](https://github.com/Veropugliese/entrega-2/actions/runs/33249475392), 11:09 UTC, todavía sobre el código pre-arreglo) también fue exitosa y generó el JSON que está en [`../corridas/con-herramienta_2026-08-29.json`](../corridas/con-herramienta_2026-08-29.json) — o sea que la falla del 24/08 fue puntual (un 503 transitorio), no un problema estructural del contrato ni de la búsqueda.
 
-## 6. Lo que sigue abierto
+## 6. Recepción de correo: confirmada
 
-Al momento de escribir esto, todavía se está diagnosticando un problema separado con la recepción de los correos (no es el mismo issue que el de la frecuencia del workflow — el paso de envío figura exitoso en los logs de GitHub Actions, así que el fallo, si existe, está en otro punto: bandeja de spam, dirección de destino, o formato). Se deja documentado como abierto en vez de darlo por resuelto sin evidencia.
+Además de la falla del cron, había un problema separado: el correo diario no estaba llegando a destino, pese a que el paso de envío figuraba exitoso en los logs de GitHub Actions (el fallo no estaba en el script, sino en otro punto de la entrega — spam, dirección, o configuración del emisor). Se corrigió, y el 30/08 se confirmó la recepción real del correo. Se documenta acá con la misma vara que el resto de este repositorio: no se da nada por resuelto hasta tener la confirmación observable, y esta ya la tiene.
